@@ -2498,6 +2498,7 @@ functions = {
         'returns': 'ViStatus'
     },
     'WriteArbWaveformComplexF32': {
+        'codegen_method': 'CustomCode',
         'parameters': [
             {
                 'direction': 'in',
@@ -2516,8 +2517,8 @@ functions = {
             },
             {
                 'direction': 'in',
-                'grpc_type': 'repeated nidevice_grpc.NIComplexNumberF32',
                 'name': 'wfmData',
+                'grpc_type': 'repeated float',
                 'size': {
                     'mechanism': 'len',
                     'value': 'numberOfSamples'
@@ -2533,6 +2534,7 @@ functions = {
         'returns': 'ViStatus'
     },
     'WriteArbWaveformComplexF64': {
+        'codegen_method': 'CustomCode',
         'parameters': [
             {
                 'direction': 'in',
@@ -2551,8 +2553,8 @@ functions = {
             },
             {
                 'direction': 'in',
-                'grpc_type': 'repeated nidevice_grpc.NIComplexNumber',
                 'name': 'wfmData',
+                'grpc_type': 'repeated double',
                 'size': {
                     'mechanism': 'len',
                     'value': 'numberOfSamples'
@@ -2568,6 +2570,7 @@ functions = {
         'returns': 'ViStatus'
     },
     'WriteArbWaveformComplexI16': {
+        'codegen_method': 'CustomCode',
         'parameters': [
             {
                 'direction': 'in',
@@ -2586,7 +2589,7 @@ functions = {
             },
             {
                 'direction': 'in',
-                'grpc_type': 'repeated nidevice_grpc.NIComplexI16',
+                'grpc_type': 'repeated sint32',
                 'name': 'wfmData',
                 'size': {
                     'mechanism': 'len',
